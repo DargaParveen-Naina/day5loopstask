@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Part 1: Functional Scope vs Block Scope (let, var, const) — 10 Output Based Questions
+
+    <script>
+        function test() {
+            var x = 10;
+            if (true) {
+                var x = 20;
+                console.log(x);
+            }
+            console.log(x);
+        }
+        test();
+    </script>
+
+    <!-- <script>
+        function example() {
+            let y = 5;
+            if (true) {
+                let y = 10;
+                console.log(y);
+            }
+            console.log(y);
+        }
+        example();
+    </script> -->
+
+    <!-- <script>
+        function run() {
+            if (true) {
+                var a = 100;
+                let b = 200;
+                const c = 300;
+            }
+            console.log(a);
+            console.log(typeof(b));
+        }
+        run();
+    </script> -->
+
+    <!-- <script>
+        var x = 1;
+        function outer() {
+            console.log(x);
+            var x = 2;
+        }
+        outer();
+    </script>  -->
+
+    <!-- <script>
+        let x = 10;
+        {
+            let x = 20;
+            {
+                let x = 30;
+                console.log(x);
+            }
+            console.log(x);
+        }
+        console.log(x);
+    </script> -->
+
+    <!-- <script>
+        {
+            var a = 1;
+            let b = 2;
+            const c = 3;
+        }
+        console.log(a);
+        console.log(typeof b);
+        console.log(typeof c);
+    </script> -->
+<!-- 
+    <script>
+        for (var i = 0; i < 3; i++) {}
+        console.log(i);
+        for (let j = 0; j < 3; j++) {}
+        console.log(typeof j);
+    </script> -->
+
+    <!-- <script>
+        function demo() {
+            console.log(a);
+            var a = 50;
+            console.log(a);
+        }
+        demo();
+    </script> -->
+
+    <!-- <script>
+        function blockTest() {
+            const value = 5;
+            if (true) {
+                const value = 10;
+                console.log(value);
+            }
+            console.log(value);
+        }
+        blockTest();
+    </script> -->
+
+    <!-- <script>
+        function testScope() {
+            if (true) {
+                var x = "var inside";
+                let y = "let inside";
+            }
+            console.log(x);
+            console.log(typeof y);
+        }
+        testScope();
+    </script> -->
+
+    <!-- Part 2: if, else if, and switch case — Practice Tasks -->
+
+
+    <script>
+        marks=59
+        if(marks>80){
+            console.log("Grade A")
+        }else if(marks>60){
+            console.log("Grade B")
+        }else if(marks>40){
+            console.log("Grade C")
+        }else{
+            console.log("Fail")
+        }
+    </script>
+
+
+    <script>
+        number=5
+        switch(number){
+            case 1:
+            console.log("Monday")
+            break;
+            case 2:
+            console.log("Tuesday")
+            break;
+            case 3:
+            console.log("Wednesday")
+            break;
+            case 4:
+            console.log("Thursday")
+            break;
+            case 5:
+            console.log("Friday")
+            break;
+            case 6:
+            console.log("Saturday")
+            break;
+            default:
+            console.log("Sunday")
+        }
+    </script>
+
+
+
+    <script>
+        a=6
+        b=4
+        operator="+"
+        switch(operator){
+            case "+":
+            console.log(a+b)
+            break;
+            case "-":
+            console.log(a-b)
+            break;
+            case "+":
+            console.log(a*b)
+            break;
+            case "-":
+            console.log(a/b)
+            break;
+            default:
+            console.log("Enter valid operator")
+        }
+    </script>
+    
+
+    
+    <script>
+        color="Green"
+        switch(color){
+            case "Red":
+            console.log("Stop")
+            break;
+            case "Yellow":
+            console.log("Wait")
+            break;
+            case "Green":
+            console.log("Go")
+            break;
+            default:
+            console.log("Enter valid color")
+        }
+    </script>
+    
+    <script>
+        age=89
+        if(age<=13){
+            console.log("Child")
+        }else if(age>13 && age<=19){
+            console.log("Teen")
+        }else if(age>20 && age<=59){
+            console.log("Adult")
+        }else if(age>60){
+            console.log("Senior")
+        }
+    </script>
+</body>
+</html>
